@@ -1,0 +1,29 @@
+{
+  "name": "tmdb-cli",
+  "version": "1.0.0",
+  "description": "A command-line interface to fetch and display movies from The Movie Database (TMDB) API",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "tmdb-app": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --help"
+  },
+  "keywords": [
+    "tmdb",
+    "movies",
+    "cli",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "yargs": "^17.7.2",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": "^25.1.0"
+  }
+}
