@@ -16,6 +16,19 @@ const argv = yargs(hideBin(process.argv))
     demandOption: true,
     type: 'string'
   })
+
+  .option('min-rating', {
+  alias: 'r',
+  describe: 'Minimum rating (0-10)',
+  type: 'number',
+  coerce: (value) => {
+    const rating = parseFloat(value);
+    if (isNaN(rating) || rating < 0 || rating > 10) {
+      throw new Error('Rating must be between 0 and 10');
+    }
+    return rating;
+  }
+})
   .help('help')
   .alias('help', 'h')
   .version('1.0.0')

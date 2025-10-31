@@ -50,6 +50,10 @@ node index.js --type upcoming
 
 # Using shorthand
 node index.js -t playing
+
+# Filter by minimum rating
+node index.js --type popular --min-rating 7.5
+node index.js -t top -r 8
 ```
 
 ## 📝 Options
@@ -59,6 +63,8 @@ node index.js -t playing
   - `popular`: Popular movies
   - `top`: Top-rated movies
   - `upcoming`: Upcoming releases
+- `--min-rating`, `-r`: Filter movies by minimum rating (0-10, optional)
+  - Example: `--min-rating 7.5` shows only movies rated 7.5 or higher
 
 
 

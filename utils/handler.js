@@ -26,7 +26,9 @@ const handler = async (args) => {
       console.error('❌ Error: No movies found or API error');
       process.exit(1);
     }
-    
+    if (args.minRating) {
+  data.results = data.results.filter(movie => movie.vote_average >= args.minRating);
+    } 
     console.log(`✅ Found ${data.results.length} movies:\n`);
     data.results.forEach((movie, index) => {
       console.log(`${index + 1}. ${movie.title}`);
